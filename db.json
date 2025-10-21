@@ -1,0 +1,34 @@
+{
+  "Comunidade": [
+    {
+      "id": 1,
+      "titulo": "Luta contra o cigarro",
+      "nomePostador": "Anny Beatriz",
+      "dataPost": "01/08/2025",
+      "mensagem": "Desenvolvi câncer de pulmão por fumar desde os 11 anos e estou tentando me livrar desse vício.",
+      "nomeComentador": "Wanessa Fernanda",
+      "dataComentario": "02/08/2025",
+      "comentario": "Oi, Anny! Estou passando pela mesma situação que você. Estão sendo dias difíceis."
+    },
+    {
+    "id": 2,
+      "titulo": "Cada dia é um desafio",
+      "nomePostador": "Francyele Dias",
+      "dataPost": "05/08/2025",
+      "mensagem": "Cada dia é um desafio, mas estou buscando apoio na comunidade para continuar firme.",
+      "nomeComentador": "Maria Vitória",
+      "dataComentario": "06/08/2025",
+      "comentario": "Continue firme, Francyele! Você está inspirando outras pessoas com sua coragem."
+    },
+    {
+      "id": 3,
+      "titulo": "Recaídas acontecem",
+      "nomePostador": "Maria Silva",
+      "dataPost": "10/08/2025",
+      "mensagem": "Infelizmente tive uma recaída essa semana. Mas estou determinada a continuar tentando.",
+      "nomeComentador": "José Santos",
+      "dataComentario": "11/08/2025",
+      "comentario": "Não desista, Maria! O importante é continuar tentando."
+    }
+  ]
+}
