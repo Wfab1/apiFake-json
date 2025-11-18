@@ -29,6 +29,16 @@
       "nomeComentador": "José Santos",
       "dataComentario": "11/08/2025",
       "comentario": "Não desista, Maria! O importante é continuar tentando."
+    },
+     {
+      "id": 4,
+      "titulo": "Em busca de um novo tratamento",
+      "nomePostador": "Danilo Soares",
+      "dataPost": "11/11/2025",
+      "mensagem": "Infelizmente venho tendo problemas com meu tratamento. Ele não está mais fazendo efeito preciso de um novo...",
+      "nomeComentador": "Maria José",
+      "dataComentario": "12/11/2025",
+      "comentario": "Sinto muito, Danilo. Mas não desista, pesquise novas possibilidades com seu médico."
     }
   ]
 }
